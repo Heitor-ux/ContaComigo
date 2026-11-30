@@ -1,0 +1,701 @@
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+.page-content {
+    padding: 32px 40px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+/* =================================
+   SAUDAÇÃO
+================================= */
+
+.welcome-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+}
+
+.section-label {
+    display: block;
+
+    color: var(--green-primary);
+    font-size: 10px;
+    font-weight: 700;
+
+    margin-bottom: 8px;
+}
+
+.section-label::before {
+    content: '';
+
+    display: inline-block;
+    width: 16px;
+    height: 2px;
+
+    background-color: var(--green-primary);
+    margin-right: 7px;
+    vertical-align: middle;
+}
+
+.welcome-text h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.welcome-text p {
+    color: var(--text-secondary);
+    font-size: 11px;
+    margin-top: 3px;
+}
+
+.btn-primary {
+    background-color: var(--green-primary);
+    color: #07150d;
+
+    border: none;
+    border-radius: 10px;
+
+    padding: 11px 18px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #8be5b3;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   CARTÕES FINANCEIROS
+================================= */
+
+.financial-cards {
+    display: grid;
+
+    grid-template-columns: 1.3fr 1fr 1fr 1.05fr;
+
+    gap: 17px;
+    margin-bottom: 20px;
+}
+
+.financial-card {
+    min-width: 0;
+    min-height: 106px;
+
+    padding: 14px;
+
+    border-radius: 15px;
+    background: var(--gradient-card);
+}
+
+.financial-card h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.financial-card p {
+    font-size: clamp(19px, 2vw, 29px);
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+/* =================================
+   PAINÉIS DO DASHBOARD
+================================= */
+
+.dashboard-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 0.78fr;
+
+    gap: 20px 15px;
+}
+
+.dashboard-card {
+    min-width: 0;
+
+    background: var(--gradient-card);
+    border-radius: 15px;
+
+    padding: 15px 13px;
+
+    overflow: hidden;
+    color: white;
+}
+
+.dashboard-card h2 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.card-heading p {
+    font-size: 11px;
+    margin-top: 2px;
+}
+
+/* =================================
+   GRÁFICO
+================================= */
+
+.chart-card {
+    min-height: 194px;
+}
+
+.chart-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+    margin-top: 14px;
+}
+
+.bar-chart {
+    height: 115px;
+    flex: 1;
+
+    position: relative;
+}
+
+.chart-lines {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.chart-lines span {
+    width: 100%;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.bars {
+    position: absolute;
+    bottom: 0;
+    left: 10%;
+
+    height: 100%;
+
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+}
+
+.bar {
+    width: 18px;
+    border-radius: 5px 5px 0 0;
+}
+
+.bar.white {
+    background-color: white;
+}
+
+.bar.purple {
+    background-color: var(--purple);
+}
+
+.chart-circle {
+    width: 145px;
+    height: 145px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+    background-color: #d9d9d9;
+}
+
+/* =================================
+   SEUS GRUPOS
+================================= */
+
+.groups-card {
+    min-height: 194px;
+}
+
+.group-preview {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 8px;
+}
+
+.group-avatar {
+    width: 28px;
+    height: 28px;
+
+    background-color: #d9d9d9;
+    border-radius: 7px;
+}
+
+.group-line {
+    height: 1px;
+    flex: 1;
+
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+.group-button {
+    width: 55%;
+    height: 19px;
+
+    margin: 10px auto 0;
+
+    background-color: #d9d9d9;
+    border-radius: 20px;
+}
+
+/* =================================
+   HISTÓRICO
+================================= */
+
+
+/* HISTÓRICO */
+
+.history-table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.table-header,
+.history-row {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 0.7fr 0.9fr;
+    align-items: center;
+    text-align: center;
+    column-gap: 8px;
+}
+
+.table-header {
+    padding: 0 8px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-size: 10px;
+    font-weight: 600;
+    opacity: 0.6;
+}
+
+.history-row {
+    padding: 13px 8px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+    font-size: 11px;
+}
+
+.history-row:last-child {
+    border-bottom: none;
+}
+
+.history-row span,
+.history-row strong {
+    text-align: center;
+}
+
+.history-row span {
+    opacity: 0.85;
+}
+
+.history-row strong {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =================================
+   ACERTO DE CONTAS
+================================= */
+
+
+/* ACERTO DE CONTAS */
+
+.settlement-balance {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 16px;
+    margin-top: 16px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+.settlement-balance span,
+.settlement-balance small {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.settlement-balance strong {
+    font-size: 25px;
+    color: #a5e6c5;
+}
+
+.settlement-details {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-top: 18px;
+}
+
+.settlement-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.settlement-icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    font-size: 13px;
+}
+
+.settlement-icon.received {
+    background: rgba(100, 190, 130, 0.16);
+    color: #83d6a5;
+}
+
+.settlement-icon.pending {
+    background: rgba(220, 130, 110, 0.16);
+    color: #e6a18e;
+}
+
+.settlement-info {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.settlement-info strong {
+    font-size: 12px;
+}
+
+.settlement-info span {
+    font-size: 10px;
+    opacity: 0.65;
+}
+
+.settlement-amount {
+    margin-left: auto;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+.settlement-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 10px;
+    opacity: 0.6;
+}
+
+
+
+/* DESPESAS POR CATEGORIA */
+
+.expenses-card {
+    min-height: 194px;
+}
+
+.expenses-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 12px 0;
+
+    font-size: 11px;
+}
+
+.expenses-total strong {
+    font-size: 18px;
+}
+
+.expense-category {
+    margin-bottom: 9px;
+}
+
+.expense-info {
+    display: flex;
+    justify-content: space-between;
+
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.expense-bar {
+    height: 7px;
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.25);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.expense-progress {
+    height: 100%;
+
+    background-color: white;
+    border-radius: 10px;
+}
+
+
+/* MEUS GRUPOS */
+
+.groups-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+.group-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.04);
+    text-decoration: none;
+    color: inherit;
+    transition: background 0.2s ease;
+}
+
+.group-item:hover {
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.group-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.10);
+    color: #a5e6c5;
+    font-size: 15px;
+}
+
+.group-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.group-info h3 {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.group-info span {
+    font-size: 10px;
+    opacity: 0.65;
+}
+
+.group-value {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 4px;
+    margin-left: auto;
+    text-align: right;
+}
+
+.group-value span {
+    font-size: 10px;
+    opacity: 0.65;
+}
+
+.group-value strong {
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* MODAL NOVA DESPESA */
+
+.modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-overlay.active {
+    display: flex;
+}
+
+.expense-modal {
+    width: 100%;
+    max-width: 480px;
+    max-height: 90vh;
+    overflow-y: auto;
+    padding: 28px;
+    border-radius: 18px;
+    background: #202b26;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #f2f5f3;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.modal-header h2 {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.modal-header p {
+    font-size: 12px;
+    color: #9ca9a1;
+}
+
+.modal-close {
+    background: transparent;
+    border: none;
+    color: #aab5ae;
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 17px;
+    min-width: 0;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: 600;
+    color: #dce5df;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 9px;
+    border: 1px solid #3a4840;
+    background: #29362f;
+    color: #f2f5f3;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #91d5ae;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #849188;
+}
+
+.form-group select option {
+    background: #29362f;
+    color: white;
+}
+
+.form-group textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+.form-group input[type="date"] {
+    color-scheme: dark;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.modal-actions button {
+    padding: 12px 18px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-cancel {
+    background: transparent;
+    border: 1px solid #48564d;
+    color: #dce5df;
+}
+
+.btn-cancel:hover {
+    background: #344139;
+}
+
+.btn-save {
+    background: #a5e6c5;
+    border: none;
+    color: #193a2a;
+}
+
+.btn-save:hover {
+    background: #8edbb2;
+}
+
+@media (max-width: 480px) {
+    .expense-modal {
+        padding: 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .modal-actions button {
+        padding: 11px 13px;
+    }
+}

@@ -1,0 +1,59 @@
+
+/* =================================
+   CONFIGURAÇÕES GLOBAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /* CORES PRINCIPAIS */
+    --background: #101511;
+    --sidebar: #151c17;
+    --border: #29352d;
+
+    /* VERDES */
+    --green-primary: #66d39a;
+    --green-light: #70d9a4;
+    --green-dark: #15583e;
+
+    /* TEXTOS */
+    --text-primary: #ffffff;
+    --text-secondary: #a5aaa6;
+
+    /* CORES AUXILIARES */
+    --purple: #8054a9;
+
+    /* GRADIENTES */
+    --gradient-card: linear-gradient(
+        110deg,
+        #70d9a4 0%,
+        #367755 100%
+    );
+
+    --gradient-banner: linear-gradient(
+        135deg,
+        #70d9a4,
+        #15583e
+    );
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--background);
+    color: var(--text-primary);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}

@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContaComigo | Visão Geral</title>
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/layout.css">
+    <link rel="stylesheet" href="CSS/pages/visao-geral.css">
+    <link rel="stylesheet" href="CSS/global.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon"><img src="assets/icones/icone_barra_64px.png" alt=""></div>
+
+                <div class="logo-text">
+                    <h2>conta<span>comigo</span></h2>
+                    <small>FINANÇAS COMPARTILHADAS</small>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <div class="nav-section">
+                    <span class="nav-title">MENU PRINCIPAL</span>
+
+                    <a href="index.html" class="nav-link active">
+                        Visão Geral
+                    </a>
+
+                    <a href="pages/meus-grupos.html" class="nav-link">
+                        Meus Grupos
+                    </a>
+
+                    <a href="pages/atividades.html" class="nav-link">
+                        Atividades
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <span class="nav-title">PREFERÊNCIAS</span>
+
+                    <a href="pages/minha-conta.html" class="nav-link">
+                        Minha Conta
+                    </a>
+
+                    <a href="pages/suporte.html" class="nav-link">
+                        Suporte
+                    </a>
+                </div>
+
+            </nav>
+
+            <!-- ESPAÇO VISUAL -->
+            <div class="sidebar-banner"></div>
+
+            <!-- PERFIL -->
+            <div class="sidebar-profile">
+                <div class="avatar"></div>
+
+                <div class="profile-info">
+                    <span>Usuário</span>
+                    <small>Minha conta</small>
+                </div>
+
+                <span class="profile-options">•••</span>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-area">
+
+            <!-- CABEÇALHO -->
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>ContaComigo</span>
+                    <span>/</span>
+                    <span>Visão Geral</span>
+                </div>
+
+                <div class="topbar-profile">
+                    <div class="notification-icon"></div>
+                    <div class="avatar large"></div>
+                </div>
+
+            </header>
+
+
+            <!-- CONTEÚDO DA PÁGINA -->
+            <div class="page-content">
+
+                <!-- SAUDAÇÃO -->
+                <section class="welcome-section">
+
+                    <div class="welcome-text">
+                        <span class="section-label">
+                            SEU ESPAÇO FINANCEIRO
+                        </span>
+
+                        <h1>Bom dia, Usuário!</h1>
+
+                        <p>
+                            Aqui está um panorama das suas despesas compartilhadas.
+                        </p>
+                    </div>
+
+                <button class="btn-primary" id="openExpenseModal">
+                    + nova despesa
+                </button>
+
+                </section>
+
+
+                <!-- CARTÕES FINANCEIROS -->
+                <section class="financial-cards">
+
+                    <article class="financial-card balance-card">
+                        <h3>Seu saldo</h3>
+                        <p>R$43,99</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <h3>A pagar</h3>
+                        <p>R$43,99</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <h3>A receber</h3>
+                        <p>R$43,99</p>
+                    </article>
+
+                    <article class="financial-card">
+                        <h3>Despesa do mês</h3>
+                        <p>R$430,99</p>
+                    </article>
+
+                </section>
+
+
+                <!-- PRIMEIRA LINHA DE PAINÉIS -->
+                <section class="dashboard-grid">
+
+                    <!-- GRÁFICO -->
+                    
+                    <article class="dashboard-card expenses-card">
+
+                        <div class="card-heading">
+                            <h2>Despesas por categoria</h2>
+                            <p>Distribuição dos gastos deste mês</p>
+                        </div>
+
+                        <div class="expenses-total">
+                            <span>Total gasto</span>
+                            <strong>R$ 430,99</strong>
+                        </div>
+
+                        <div class="expense-category">
+
+                            <div class="expense-info">
+                                <span>Moradia</span>
+                                <span>R$ 200,00</span>
+                            </div>
+
+                            <div class="expense-bar">
+                                <div class="expense-progress" style="width: 46%;"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="expense-category">
+
+                            <div class="expense-info">
+                                <span>Alimentação</span>
+                                <span>R$ 120,00</span>
+                            </div>
+
+                            <div class="expense-bar">
+                                <div class="expense-progress" style="width: 28%;"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="expense-category">
+
+                            <div class="expense-info">
+                                <span>Transporte</span>
+                                <span>R$ 65,99</span>
+                            </div>
+
+                            <div class="expense-bar">
+                                <div class="expense-progress" style="width: 15%;"></div>
+                            </div>
+
+                        </div>
+
+                        <div class="expense-category">
+
+                            <div class="expense-info">
+                                <span>Lazer</span>
+                                <span>R$ 45,00</span>
+                            </div>
+
+                            <div class="expense-bar">
+                                <div class="expense-progress" style="width: 11%;"></div>
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- SEUS GRUPOS -->
+                    
+                <article class="dashboard-card groups-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h2>Meus grupos</h2>
+                            <p>Resumo dos seus grupos compartilhados</p>
+                        </div>
+                        <a href="pages/meus-grupos.html" class="see-all">
+                        </a>
+                    </div>
+
+                    <div class="groups-list">
+
+                        <!-- Grupo Viagem -->
+                        <a href="pages/grupo.html" class="group-item">
+                            <div class="group-icon">
+                                <i class="fa-solid fa-plane"></i>
+                            </div>
+
+                            <div class="group-info">
+                                <h3>Viagem</h3>
+                                <span>4 participantes</span>
+                            </div>
+
+                            <div class="group-value">
+                                <span>Sua parte</span>
+                                <strong>R$ 612,50</strong>
+                            </div>
+                        </a>
+
+                        <!-- Grupo Viagem 02 -->
+                        <a href="pages/grupo.html" class="group-item">
+                            <div class="group-icon">
+                                <i class="fa-solid fa-map"></i>
+                            </div>
+
+                            <div class="group-info">
+                                <h3>Viagem 02</h3>
+                                <span>3 participantes</span>
+                            </div>
+
+                            <div class="group-value">
+                                <span>Sua parte</span>
+                                <strong>R$ 600,00</strong>
+                            </div>
+                        </a>
+
+                        <!-- Grupo Apartamento -->
+                        <a href="pages/grupo.html" class="group-item">
+                            <div class="group-icon">
+                                <i class="fa-solid fa-house"></i>
+                            </div>
+
+                            <div class="group-info">
+                                <h3>Apartamento</h3>
+                                <span>2 participantes</span>
+                            </div>
+
+                            <div class="group-value">
+                                <span>Sua parte</span>
+                                <strong>R$ 1.600,00</strong>
+                            </div>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+
+                    <!-- HISTÓRICO -->
+                    
+                <article class="dashboard-card history-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h2>Histórico</h2>
+                            <p>Suas movimentações recentes</p>
+                        </div>
+
+                        <a href="pages/atividades.html" class="see-all">
+                        </a>
+                    </div>
+
+                    <div class="history-table">
+
+                        <div class="table-header">
+                            <span>Descrição</span>
+                            <span>Grupo</span>
+                            <span>Data</span>
+                            <span>Valor</span>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Mercado</span>
+                            <span>Apartamento</span>
+                            <span>29/11</span>
+                            <strong>R$ 185,00</strong>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Passagens</span>
+                            <span>Viagem</span>
+                            <span>28/11</span>
+                            <strong>R$ 420,00</strong>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Restaurante</span>
+                            <span>Viagem 02</span>
+                            <span>27/11</span>
+                            <strong>R$ 96,50</strong>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Conta de luz</span>
+                            <span>Apartamento</span>
+                            <span>26/11</span>
+                            <strong>R$ 142,80</strong>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Hospedagem</span>
+                            <span>Viagem</span>
+                            <span>25/11</span>
+                            <strong>R$ 350,00</strong>
+                        </div>
+
+                        <div class="history-row">
+                            <span>Combustível</span>
+                            <span>Viagem 02</span>
+                            <span>24/11</span>
+                            <strong>R$ 120,00</strong>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                    <!-- ACERTO DE CONTAS -->
+                    
+                <article class="dashboard-card settlement-card">
+
+                    <div class="card-heading">
+                        <div>
+                            <h2>Acerto de contas</h2>
+                            <p>Resumo das suas pendências</p>
+                        </div>
+
+                        <a href="pages/atividades.html" class="see-all">
+                        </a>
+                    </div>
+
+                    <div class="settlement-balance">
+                        <span>Seu saldo geral</span>
+                        <strong>+ R$ 250,00</strong>
+                        <small>Você tem a receber</small>
+                    </div>
+
+                    <div class="settlement-details">
+
+                        <div class="settlement-item">
+                            <div class="settlement-icon received">
+                                <i class="fa-solid fa-arrow-down-left"></i>
+                            </div>
+
+                            <div class="settlement-info">
+                                <strong>A receber</strong>
+                                <span>2 pessoas</span>
+                            </div>
+
+                            <strong class="settlement-amount">
+                                R$ 350,00
+                            </strong>
+                        </div>
+
+                        <div class="settlement-item">
+                            <div class="settlement-icon pending">
+                                <i class="fa-solid fa-arrow-up-right"></i>
+                            </div>
+
+                            <div class="settlement-info">
+                                <strong>A pagar</strong>
+                                <span>1 pessoa</span>
+                            </div>
+
+                            <strong class="settlement-amount">
+                                R$ 100,00
+                            </strong>
+                        </div>
+
+                    </div>
+
+                    <div class="settlement-footer">
+                        <span>Última atualização</span>
+                        <span>Hoje</span>
+                    </div>
+
+                </article>
+
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+<!-- MODAL NOVA DESPESA -->
+<div class="modal-overlay" id="expenseModal">
+
+    <div class="expense-modal">
+
+        <div class="modal-header">
+            <div>
+                <h2>Nova despesa</h2>
+                <p>Adicione uma despesa ao seu grupo</p>
+            </div>
+
+            <button class="modal-close" id="closeExpenseModal"
+                aria-label="Fechar modal">
+                &times;
+            </button>
+        </div>
+
+        <form id="expenseForm">
+
+            <div class="form-group">
+                <label for="expenseDescription">
+                    Descrição da despesa
+                </label>
+                <input type="text" id="expenseDescription"
+                    placeholder="Ex.: Compra no mercado" required>
+            </div>
+
+            <div class="form-group">
+                <label for="expenseAmount">Valor total</label>
+                <input type="number" id="expenseAmount"
+                    placeholder="0,00" min="0.01" step="0.01" required>
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="expenseGroup">Grupo</label>
+                    <select id="expenseGroup" required>
+                        <option value="">Selecione</option>
+                        <option value="Apartamento">Apartamento</option>
+                        <option value="Viagem">Viagem</option>
+                        <option value="Viagem 02">Viagem 02</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="expenseCategory">Categoria</label>
+                    <select id="expenseCategory" required>
+                        <option value="">Selecione</option>
+                        <option value="Moradia">Moradia</option>
+                        <option value="Alimentação">Alimentação</option>
+                        <option value="Transporte">Transporte</option>
+                        <option value="Lazer">Lazer</option>
+                        <option value="Outros">Outros</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="expenseDate">Data da despesa</label>
+                <input type="date" id="expenseDate" required>
+            </div>
+
+            <div class="form-group">
+                <label for="expenseNotes">
+                    Observações (opcional)
+                </label>
+                <textarea id="expenseNotes"
+                    placeholder="Adicione algum detalhe..."></textarea>
+            </div>
+
+            <div class="modal-actions">
+                <button type="button" class="btn-cancel"
+                    id="cancelExpense">
+                    Cancelar
+                </button>
+
+                <button type="submit" class="btn-save">
+                    Adicionar despesa
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>
