@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ContaComigo | Detalhes do Grupo</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/CSS/layout.css">
+    <link rel="stylesheet" href="/CSS/global.css">
+    <link rel="stylesheet" href="/CSS/pages/grupo.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="/js/pages/grupo.js" defer></script>
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- MENU LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="../assets/icones/icone_barra_64px.png" alt="">
+                </div>
+
+                <div class="logo-text">
+                    <h2>conta<span>comigo</span></h2>
+                    <small>FINANÇAS COMPARTILHADAS</small>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+
+                <div class="nav-section">
+                    <span class="nav-title">MENU PRINCIPAL</span>
+
+                    <a href="../index.html" class="nav-link">
+                        Visão Geral
+                    </a>
+
+                    <a href="meus-grupos.html" class="nav-link active">
+                        Meus Grupos
+                    </a>
+
+                    <a href="atividades.html" class="nav-link">
+                        Atividades
+                    </a>
+                </div>
+
+                <div class="nav-section">
+                    <span class="nav-title">PREFERÊNCIAS</span>
+
+                    <a href="minha-conta.html" class="nav-link">
+                        Minha Conta
+                    </a>
+
+                    <a href="suporte.html" class="nav-link">
+                        Suporte
+                    </a>
+                </div>
+
+            </nav>
+
+            <div class="sidebar-banner"></div>
+
+            <div class="sidebar-profile">
+                <div class="avatar"></div>
+
+                <div class="profile-info">
+                    <span>Usuário</span>
+                    <small>Minha conta</small>
+                </div>
+
+                <span class="profile-options">•••</span>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+        <main class="main-area">
+
+            <!-- CABEÇALHO -->
+            <header class="topbar">
+
+                <div class="breadcrumb">
+                    <span>ContaComigo</span>
+                    <span>/</span>
+                    <a href="meus-grupos.html">Meus Grupos</a>
+                    <span>/</span>
+                    <span id="breadcrumbGroup">Grupo</span>
+                </div>
+
+                <div class="topbar-profile">
+                    <div class="notification-icon"></div>
+                    <div class="avatar large"></div>
+                </div>
+
+            </header>
+
+
+            <!-- CONTEÚDO DA PÁGINA -->
+            <div class="page-content group-page">
+
+                <!-- IDENTIFICAÇÃO DO GRUPO -->
+                <section class="group-header">
+
+                    <div class="group-welcome">
+
+                        <span class="section-label">SEU GRUPO</span>
+
+                        <h1 id="groupTitle">Bom dia, Usuário!</h1>
+
+                        <p id="groupDescription">
+                            Aqui está um panorama das suas despesas compartilhadas.
+                        </p>
+
+                    </div>
+
+                    <span class="group-status">
+                        <i class="fa-solid fa-circle"></i>
+                        Grupo ativo
+                    </span>
+
+                </section>
+
+
+                <!-- PAINÉIS PRINCIPAIS -->
+                <section class="group-dashboard">
+
+                    <!-- PAINEL FINANCEIRO -->
+                    <article class="group-panel financial-panel">
+
+                        <div class="financial-summary">
+
+                            <div>
+                                <h2 id="financialGroupName">Viagem</h2>
+
+                                <p>Total de despesas compartilhadas</p>
+                            </div>
+
+                            <span class="financial-period" id="groupPeriod">
+                                Novembro, 2026
+                            </span>
+
+                        </div>
+
+                        <strong class="financial-total" id="groupTotal">
+                            R$ 0,00
+                        </strong>
+
+                        <div class="financial-divider"></div>
+
+
+                        <!-- ÚLTIMAS DESPESAS -->
+                        <div class="recent-expenses">
+
+                            <div class="panel-heading">
+                                <div>
+                                    <h3>Últimas despesas</h3>
+                                    <p>Movimentações recentes do grupo</p>
+                                </div>
+
+                                <span class="heading-icon">
+                                    <i class="fa-solid fa-receipt"></i>
+                                </span>
+                            </div>
+
+                            <div class="expense-list" id="expenseList">
+                                <!-- Preenchido pelo JavaScript -->
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PAINÉIS LATERAIS -->
+                    <div class="group-side-panels">
+
+                        <!-- INTEGRANTES -->
+                        <article class="group-panel members-panel">
+
+                            <div class="panel-heading">
+
+                                <div>
+                                    <h3>Integrantes</h3>
+                                    <p id="memberCount">Participantes do grupo</p>
+                                </div>
+
+                                <i class="fa-solid fa-users panel-icon"></i>
+
+                            </div>
+
+                            <div class="members-list" id="membersList">
+                                <!-- Preenchido pelo JavaScript -->
+                            </div>
+
+                            <button class="add-member-button" id="addMemberButton">
+                                <i class="fa-solid fa-plus"></i>
+                                Adicionar integrante
+                            </button>
+
+                        </article>
+
+
+                        <!-- ACERTO DE CONTAS -->
+                        <article class="group-panel settlement-panel">
+
+                            <div class="panel-heading">
+
+                                <div>
+                                    <h3>Acerto de Contas</h3>
+                                    <p>Resumo dos valores entre integrantes</p>
+                                </div>
+
+                                <i class="fa-solid fa-scale-balanced panel-icon"></i>
+
+                            </div>
+
+                            <div class="settlement-list" id="settlementList">
+                                <!-- Preenchido pelo JavaScript -->
+                            </div>
+
+                            <div class="settlement-footer">
+                                <span>Situação do grupo</span>
+                                <strong id="settlementStatus">Em andamento</strong>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </section>
+
+
+                <!-- INFORMAÇÕES ADICIONAIS -->
+                <section class="group-information">
+
+                    <div class="information-item">
+                        <span class="information-icon">
+                            <i class="fa-solid fa-calendar-days"></i>
+                        </span>
+
+                        <div>
+                            <small>Data de criação</small>
+                            <strong id="groupCreated">01/11/2026</strong>
+                        </div>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-icon purple">
+                            <i class="fa-solid fa-receipt"></i>
+                        </span>
+
+                        <div>
+                            <small>Total de despesas</small>
+                            <strong id="expenseCount">0 lançamentos</strong>
+                        </div>
+                    </div>
+
+                    <div class="information-item">
+                        <span class="information-icon yellow">
+                            <i class="fa-solid fa-user-shield"></i>
+                        </span>
+
+                        <div>
+                            <small>Administrador</small>
+                            <strong id="groupAdmin">Usuário</strong>
+                        </div>
+                    </div>
+
+                </section>
+
+            </div>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
