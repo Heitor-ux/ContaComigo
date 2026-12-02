@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minha Conta | ContaComigo</title>
+
+    <link rel="stylesheet" href="../CSS/global.css">
+    <link rel="stylesheet" href="../CSS/layout.css">
+    <link rel="stylesheet" href="../CSS/pages/minha-conta.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <div class="logo-icon">
+                <img src="../assets/icones/icone_barra_64px.png" alt="">
+            </div>
+
+            <div class="logo-text">
+                <h2>conta<span>comigo</span></h2>
+                <small>FINANÇAS COMPARTILHADAS</small>
+            </div>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <div class="nav-section">
+
+                <span class="nav-title">MENU PRINCIPAL</span>
+
+                <a href="../dashboard.html" class="nav-link">
+                    Visão Geral
+                </a>
+
+                <a href="meus-grupos.html" class="nav-link">
+                    Meus Grupos
+                </a>
+
+                <a href="atividades.html" class="nav-link">
+                    Atividades
+                </a>
+
+            </div>
+
+            <div class="nav-section">
+
+                <span class="nav-title">PREFERÊNCIAS</span>
+
+                <a href="minha-conta.html" class="nav-link active">
+                    Minha Conta
+                </a>
+
+                <a href="suporte.html" class="nav-link">
+                    Suporte
+                </a>
+
+            </div>
+
+        </nav>
+
+        <!-- ESPAÇO VISUAL -->
+        <div class="sidebar-banner"></div>
+
+        <!-- PERFIL -->
+        <div class="sidebar-profile">
+
+            <div class="avatar"></div>
+
+            <div class="profile-info">
+                <span>Usuário</span>
+                <small>Minha conta</small>
+            </div>
+
+            <span class="profile-options">•••</span>
+
+        </div>
+
+    </aside>
+
+
+    <!-- ÁREA PRINCIPAL -->
+    <main class="main-area">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="breadcrumb">
+                <span>Preferências</span>
+                <i class="fa-solid fa-chevron-right"></i>
+                <strong>Minha Conta</strong>
+            </div>
+
+        </header>
+
+
+        <!-- CONTEÚDO -->
+        <section class="page-content account-page">
+
+            <div class="account-header">
+
+                <div>
+                    <span class="section-label">
+                        CONFIGURAÇÕES PESSOAIS
+                    </span>
+
+                    <h1>Minha Conta</h1>
+
+                    <p>
+                        Gerencie suas informações pessoais e preferências.
+                    </p>
+                </div>
+
+            </div>
+
+
+            <!-- PAINEL PRINCIPAL -->
+            <div class="account-panel">
+
+
+                <!-- SEÇÃO 1: PERFIL -->
+                <section class="account-section profile-section">
+
+                    <div class="profile-main">
+
+                        <div class="profile-photo-area">
+
+                            <div class="profile-photo">
+                                <i class="fa-solid fa-user"></i>
+                            </div>
+
+                            <span class="profile-email">
+                                usuario@email.com
+                            </span>
+
+                        </div>
+
+
+                        <div class="profile-description">
+
+                            <span class="section-label">
+                                PERFIL DO USUÁRIO
+                            </span>
+
+                            <h2>Usuário</h2>
+
+                            <p>
+                                Conta pessoal do ContaComigo
+                            </p>
+
+                        </div>
+
+
+                        <div class="account-status">
+
+                            <span class="status-indicator"></span>
+
+                            <div>
+                                <strong>Ativo</strong>
+                                <small>Status da conta</small>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <div class="account-divider"></div>
+
+
+                <!-- SEÇÃO 2: INFORMAÇÕES PESSOAIS -->
+                <section class="account-section">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon">
+                            <i class="fa-solid fa-id-card"></i>
+                        </div>
+
+                        <div>
+                            <h2>Informações pessoais</h2>
+
+                            <p>
+                                Informações básicas da sua conta.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="personal-information">
+
+                        <div class="information-field">
+
+                            <label>Nome completo</label>
+
+                            <div class="information-value">
+                                <i class="fa-solid fa-user"></i>
+                                <span>Usuário</span>
+                            </div>
+
+                        </div>
+
+
+                        <div class="information-field">
+
+                            <label>E-mail</label>
+
+                            <div class="information-value">
+                                <i class="fa-solid fa-envelope"></i>
+                                <span>usuario@email.com</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <div class="account-divider"></div>
+
+
+                <!-- SEÇÃO 3: PREFERÊNCIAS -->
+                <section class="account-section preferences-section">
+
+                    <div class="section-heading">
+
+                        <div class="section-icon">
+                            <i class="fa-solid fa-sliders"></i>
+                        </div>
+
+                        <div>
+                            <h2>Preferências</h2>
+
+                            <p>
+                                Personalize sua experiência no ContaComigo.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="preferences-list">
+
+
+                        <!-- NOTIFICAÇÕES -->
+                        <div class="preference-item">
+
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-bell"></i>
+                            </div>
+
+                            <div class="preference-description">
+
+                                <strong>Notificações</strong>
+
+                                <span>
+                                    Receber avisos sobre movimentações dos grupos.
+                                </span>
+
+                            </div>
+
+                            <label class="switch">
+
+                                <input type="checkbox" checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- ALERTAS -->
+                        <div class="preference-item">
+
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-receipt"></i>
+                            </div>
+
+                            <div class="preference-description">
+
+                                <strong>Alertas de despesas</strong>
+
+                                <span>
+                                    Receber avisos sobre novas despesas registradas.
+                                </span>
+
+                            </div>
+
+                            <label class="switch">
+
+                                <input type="checkbox" checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- RESUMO -->
+                        <div class="preference-item">
+
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-chart-pie"></i>
+                            </div>
+
+                            <div class="preference-description">
+
+                                <strong>Resumo financeiro</strong>
+
+                                <span>
+                                    Receber resumos periódicos das movimentações.
+                                </span>
+
+                            </div>
+
+                            <label class="switch">
+
+                                <input type="checkbox">
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+
+                        <!-- TEMA -->
+                        <div class="preference-item">
+
+                            <div class="preference-icon">
+                                <i class="fa-solid fa-moon"></i>
+                            </div>
+
+                            <div class="preference-description">
+
+                                <strong>Aparência escura</strong>
+
+                                <span>
+                                    Utilizar o tema escuro na plataforma.
+                                </span>
+
+                            </div>
+
+                            <label class="switch">
+
+                                <input type="checkbox" checked>
+
+                                <span class="slider"></span>
+
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
