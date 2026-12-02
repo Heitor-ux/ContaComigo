@@ -1,0 +1,425 @@
+
+/* =====================================
+   LOGIN - CONTA COMIGO
+===================================== */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    background: #101411;
+    color: #f5f5f5;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+.login-page {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    min-height: 100vh;
+}
+
+/* =====================================
+   LADO VISUAL
+===================================== */
+
+.login-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 65px 9%;
+    overflow: hidden;
+
+    background:
+        radial-gradient(circle at 80% 25%, rgba(51, 143, 89, 0.20), transparent 35%),
+        linear-gradient(145deg, #17251c, #101713 70%);
+}
+
+.login-visual::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 1px solid rgba(104, 190, 130, 0.12);
+    border-radius: 50%;
+    right: -180px;
+    bottom: -170px;
+}
+
+.login-visual::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border: 1px solid rgba(104, 190, 130, 0.10);
+    border-radius: 50%;
+    right: -105px;
+    bottom: -95px;
+}
+
+.visual-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 650px;
+    min-height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.visual-logo {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.visual-logo img,
+.mobile-logo img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.visual-logo h2,
+.mobile-logo h2 {
+    font-size: 25px;
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.visual-logo h2 span,
+.mobile-logo h2 span {
+    color: #79c98b;
+}
+
+.visual-logo small {
+    display: block;
+    margin-top: 3px;
+    color: #8b9b8e;
+    font-size: 9px;
+    letter-spacing: 1.4px;
+}
+
+.visual-message {
+    max-width: 570px;
+    margin-top: 50px;
+}
+
+.visual-label {
+    color: #8bd69a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.visual-message h1 {
+    font-size: clamp(36px, 4vw, 57px);
+    line-height: 1.18;
+    letter-spacing: -2px;
+    margin: 22px 0;
+}
+
+.visual-message h1 span {
+    color: #83d494;
+}
+
+.visual-message p {
+    max-width: 440px;
+    color: #a8b3aa;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.visual-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #829087;
+    font-size: 11px;
+}
+
+.visual-footer i {
+    color: #83d494;
+    margin-right: 6px;
+}
+
+/* =====================================
+   ÁREA DE LOGIN
+===================================== */
+
+.login-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 35px;
+    background: #111613;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 410px;
+}
+
+.login-heading {
+    margin-bottom: 38px;
+}
+
+.login-heading > span {
+    color: #83d494;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.login-heading h1 {
+    font-size: 30px;
+    letter-spacing: -1px;
+    margin: 13px 0 9px;
+}
+
+.login-heading p {
+    color: #929d94;
+    font-size: 13px;
+}
+
+/* CAMPOS */
+
+.form-group {
+    margin-bottom: 23px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #dce4dd;
+}
+
+.input-container {
+    height: 53px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 0 16px;
+
+    background: #1a211c;
+    border: 1px solid #303a32;
+    border-radius: 9px;
+    transition: 0.2s;
+}
+
+.input-container:focus-within {
+    border-color: #78c98a;
+    box-shadow: 0 0 0 3px rgba(120, 201, 138, 0.08);
+}
+
+.input-container > i {
+    color: #829087;
+    font-size: 14px;
+}
+
+.input-container input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #fff;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.input-container input::placeholder {
+    color: #667269;
+}
+
+.toggle-password {
+    border: none;
+    background: transparent;
+    color: #829087;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* OPÇÕES */
+
+.login-options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 7px 0 27px;
+    font-size: 11px;
+}
+
+.remember-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #aeb8b0;
+    cursor: pointer;
+}
+
+.remember-option input {
+    accent-color: #78c98a;
+    cursor: pointer;
+}
+
+.login-options a,
+.register-text a {
+    color: #83d494;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-options a:hover,
+.register-text a:hover {
+    color: #a5e6b1;
+}
+
+/* BOTÃO */
+
+.login-button {
+    width: 100%;
+    height: 53px;
+    border: none;
+    border-radius: 9px;
+
+    background: #79c98b;
+    color: #102016;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.login-button i {
+    margin-left: 9px;
+}
+
+.login-button:hover {
+    background: #91dda1;
+    transform: translateY(-2px);
+}
+
+/* DIVISOR */
+
+.login-divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 32px 0 25px;
+}
+
+.login-divider span {
+    flex: 1;
+    height: 1px;
+    background: #303a32;
+}
+
+.login-divider small {
+    color: #778279;
+    font-size: 10px;
+}
+
+/* CADASTRO */
+
+.register-text {
+    text-align: center;
+    color: #929d94;
+    font-size: 12px;
+}
+
+.register-text a {
+    margin-left: 4px;
+}
+
+/* SEGURANÇA */
+
+.login-security {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 55px;
+    color: #68756b;
+    font-size: 10px;
+}
+
+.login-security i {
+    color: #83d494;
+}
+
+.mobile-logo {
+    display: none;
+}
+
+/* =====================================
+   RESPONSIVIDADE
+===================================== */
+
+@media (max-width: 900px) {
+
+    .login-page {
+        grid-template-columns: 0.8fr 1fr;
+    }
+
+    .login-visual {
+        padding: 45px 8%;
+    }
+
+    .visual-message h1 {
+        font-size: 38px;
+    }
+
+    .visual-footer {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .login-page {
+        display: block;
+    }
+
+    .login-visual {
+        display: none;
+    }
+
+    .login-content {
+        min-height: 100vh;
+        padding: 35px 25px;
+    }
+
+    .login-box {
+        max-width: 420px;
+    }
+
+    .mobile-logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 55px;
+    }
+
+    .mobile-logo h2 {
+        font-size: 22px;
+    }
+
+    .login-heading h1 {
+        font-size: 27px;
+    }
+
+    .login-security {
+        margin-top: 45px;
+    }
+}
