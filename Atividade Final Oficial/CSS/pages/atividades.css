@@ -1,0 +1,445 @@
+
+/* =========================================
+   ATIVIDADES - CONTA COMIGO
+========================================= */
+
+.activities-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 28px 24px;
+    box-sizing: border-box;
+    color: #f1f3f5;
+}
+
+/* CABEÇALHO */
+
+.activities-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.section-label {
+    display: block;
+    color: #9aab9f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px;
+}
+
+.activities-header h1 {
+    font-size: 29px;
+    font-weight: 700;
+    margin: 0 0 8px;
+    color: #f5f7f5;
+}
+
+.activities-header p {
+    color: #929a96;
+    font-size: 13px;
+    margin: 0;
+}
+
+
+/* RESUMO */
+
+.activity-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 30px;
+}
+
+.summary-card {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    padding: 23px;
+    min-height: 112px;
+    background: linear-gradient(145deg, #202724, #191f1c);
+    border: 1px solid rgba(104, 145, 116, 0.17);
+    border-radius: 13px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.summary-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(112, 181, 130, 0.4);
+}
+
+.summary-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 17px;
+}
+
+.summary-icon.green {
+    color: #65d68a;
+    background: rgba(64, 190, 105, 0.13);
+}
+
+.summary-icon.yellow {
+    color: #e8c65c;
+    background: rgba(232, 198, 92, 0.12);
+}
+
+.summary-icon.purple {
+    color: #b59af5;
+    background: rgba(157, 121, 230, 0.13);
+}
+
+.summary-card span {
+    display: block;
+    color: #a6ada8;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.summary-card h2 {
+    color: #f4f6f4;
+    font-size: 23px;
+    font-weight: 700;
+    margin: 0 0 5px;
+}
+
+.summary-card small {
+    color: #737e77;
+    font-size: 10px;
+}
+
+
+/* SEÇÃO DE TRANSAÇÕES */
+
+.transactions-section {
+    background: linear-gradient(145deg, #202724, #191f1c);
+    border: 1px solid rgba(104, 145, 116, 0.2);
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.transactions-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.transactions-header h2 {
+    color: #f1f4f1;
+    font-size: 19px;
+    margin: 0 0 7px;
+}
+
+.transactions-header p {
+    color: #89938d;
+    font-size: 12px;
+    margin: 0;
+}
+
+.transaction-counter {
+    color: #75d492;
+    background: rgba(71, 180, 105, 0.1);
+    border: 1px solid rgba(71, 180, 105, 0.2);
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+
+/* FILTROS */
+
+.transaction-filters {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.5fr) repeat(3, minmax(130px, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #171d19;
+    border: 1px solid #343e37;
+    border-radius: 8px;
+    padding: 0 13px;
+    min-height: 42px;
+}
+
+.search-box i {
+    color: #849189;
+    font-size: 13px;
+}
+
+.search-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #e8eee9;
+    font-size: 12px;
+}
+
+.search-box input::placeholder {
+    color: #707b73;
+}
+
+.transaction-filters select {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    padding: 0 12px;
+    background: #171d19;
+    color: #cbd3cd;
+    border: 1px solid #343e37;
+    border-radius: 8px;
+    outline: none;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.transaction-filters select:focus,
+.search-box:focus-within {
+    border-color: #5dbb78;
+}
+
+.transaction-filters select option {
+    background: #202724;
+    color: #f1f3f1;
+}
+
+
+/* TABELA */
+
+.transactions-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.transactions-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+.transactions-table thead {
+    background: rgba(12, 17, 14, 0.32);
+}
+
+.transactions-table th {
+    color: #849188;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-align: left;
+    padding: 15px 12px;
+    white-space: nowrap;
+}
+
+.transactions-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid rgba(135, 154, 140, 0.11);
+    color: #c8d0ca;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+.transactions-table tbody tr {
+    transition: background 0.2s ease;
+}
+
+.transactions-table tbody tr:hover {
+    background: rgba(101, 164, 116, 0.055);
+}
+
+.transactions-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* DESCRIÇÃO */
+
+.transaction-description {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    min-width: 155px;
+}
+
+.transaction-icon {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: rgba(91, 183, 119, 0.11);
+    color: #75ce91;
+    font-size: 13px;
+}
+
+.transaction-description strong {
+    display: block;
+    color: #edf1ed;
+    font-size: 11px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.transaction-description small {
+    display: block;
+    color: #78837b;
+    font-size: 9px;
+}
+
+
+/* GRUPO */
+
+.group-name {
+    color: #c6d0c8;
+    white-space: nowrap;
+}
+
+.group-name i {
+    color: #75c98c;
+    margin-right: 5px;
+    font-size: 10px;
+}
+
+
+/* CATEGORIA */
+
+.category-tag {
+    display: inline-block;
+    padding: 5px 9px;
+    border-radius: 5px;
+    background: rgba(128, 144, 132, 0.1);
+    color: #b5c0b7;
+    font-size: 9px;
+    white-space: nowrap;
+}
+
+
+/* RESPONSÁVEL E DATA */
+
+.transaction-person {
+    color: #aab4ac;
+    white-space: nowrap;
+}
+
+.transaction-date {
+    color: #929d94;
+    white-space: nowrap;
+}
+
+
+/* VALOR */
+
+.value-column {
+    text-align: right !important;
+}
+
+.transaction-value {
+    color: #e17f7f !important;
+    font-weight: 700;
+    text-align: right;
+    white-space: nowrap;
+}
+
+
+/* ESTADO VAZIO */
+
+.empty-state {
+    text-align: center;
+    padding: 55px 20px;
+    color: #87938a;
+}
+
+.empty-state[hidden] {
+    display: none;
+}
+
+.empty-state i {
+    font-size: 28px;
+    color: #63736a;
+    margin-bottom: 15px;
+}
+
+.empty-state h3 {
+    color: #dce4dd;
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.empty-state p {
+    font-size: 11px;
+    margin: 0;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1100px) {
+
+    .activity-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .transaction-filters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search-box {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 700px) {
+
+    .activities-page {
+        padding: 22px 15px;
+    }
+
+    .activity-summary {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .summary-card {
+        padding: 18px;
+    }
+
+    .transactions-section {
+        padding: 18px 13px;
+    }
+
+    .transactions-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .transaction-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        grid-column: auto;
+    }
+
+    .activities-header h1 {
+        font-size: 25px;
+    }
+}
