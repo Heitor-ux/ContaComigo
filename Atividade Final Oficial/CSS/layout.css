@@ -241,3 +241,14 @@
     width: 58px;
     height: 58px;
 }
+
+/* Remove as barras de rolagem visíveis */
+html,
+body {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* Internet Explorer e Edge antigo */
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+    display: none; /* Chrome, Opera e Edge */
